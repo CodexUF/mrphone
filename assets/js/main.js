@@ -219,6 +219,39 @@
     }
 
     /* ------------------------------------------------------------------
+       Service cards (What we repair)
+       ------------------------------------------------------------------ */
+    var serviceCards = Array.prototype.slice.call(document.querySelectorAll('[data-service-card]'));
+    var serviceAction = document.querySelector('[data-service-action]');
+    var serviceLabel = serviceAction ? serviceAction.querySelector('[data-service-action-label]') : null;
+    var serviceLink = serviceAction ? serviceAction.querySelector('[data-service-action-link]') : null;
+
+    function selectServiceCard(card) {
+        serviceCards.forEach(function (other) {
+            var active = other === card;
+            other.classList.toggle('is-active', active);
+            other.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+
+        var title = card.getAttribute('data-service-title') || '';
+        if (serviceLabel) serviceLabel.textContent = title;
+        if (serviceLink && title) serviceLink.href = 'contact.php?service=' + encodeURIComponent(title);
+    }
+
+    serviceCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+            selectServiceCard(card);
+        });
+
+        card.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                selectServiceCard(card);
+            }
+        });
+    });
+
+    /* ------------------------------------------------------------------
        Review slider
        ------------------------------------------------------------------ */
     var slider = document.querySelector('[data-slider]');
@@ -269,12 +302,13 @@
                 });
             }
 
-            if (prevBtn) prevBtn.disabled = index === 0;
-            if (nextBtn) nextBtn.disabled = index === slides.length - 1;
+            if (prevBtn) prevBtn.disabled = false;
+            if (nextBtn) nextBtn.disabled = false;
         }
 
         function goTo(next) {
-            index = Math.max(0, Math.min(next, slides.length - 1));
+            if (!slides.length) return;
+            index = ((next % slides.length) + slides.length) % slides.length;
             render();
         }
 

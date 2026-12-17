@@ -16,6 +16,8 @@ function icon(string $name, string $class = 'h-5 w-5', float $stroke = 1.6): str
         'audio' => '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4" height="7" rx="2"/><rect x="17.5" y="13.5" width="4" height="7" rx="2"/>',
         'plug' => '<path d="M9 2.5v5M15 2.5v5"/><path d="M6.5 7.5h11v4a5.5 5.5 0 0 1-11 0v-4z"/><path d="M12 17v4.5"/>',
         'check' => '<path d="m20 6-11 11-5-5"/>',
+        'search' => '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
+        'calendar' => '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/>',
         'shield' => '<path d="M12 2.8 19 6v5.5c0 4.6-3 7.7-7 9.7-4-2-7-5.1-7-9.7V6l7-3.2z"/><path d="m9 11.5 2.2 2.2L15.5 10"/>',
         'arrow-right' => '<path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>',
         'arrow-up-right' => '<path d="M7 17 17 7"/><path d="M8 7h9v9"/>',

@@ -125,11 +125,10 @@ $stores = [
 
 $nav = [
     ['label' => 'Home', 'href' => 'index.php', 'key' => 'home'],
-    ['label' => 'Our stores', 'href' => 'mrphone-shop.php', 'key' => 'stores', 'children' => true],
-    ['label' => 'Repairs & servicing', 'href' => 'repairs-servicing.php', 'key' => 'repairs'],
-    ['label' => 'Mobile phones', 'href' => 'mobile-phones.php', 'key' => 'phones'],
-    ['label' => 'Wholesale', 'href' => 'wholesale-deals.php', 'key' => 'wholesale'],
+    ['label' => 'Repair shop', 'href' => 'repairs-servicing.php', 'key' => 'repairs'],
+    ['label' => 'Repair status', 'href' => 'repair-status.php', 'key' => 'status'],
     ['label' => 'About us', 'href' => 'about-us.php', 'key' => 'about'],
+    ['label' => 'Products store', 'href' => 'mobile-phones.php', 'key' => 'phones'],
 ];
 
 $brands = ['Apple', 'Samsung', 'Google Pixel', 'OnePlus', 'MacBook', 'Dell', 'Sony', 'Honor', 'Xiaomi'];
@@ -157,33 +156,37 @@ $commonIssues = [
 $services = [
     [
         'slug'  => 'mobile',
-        'title' => 'Mobile phone repair',
-        'copy'  => 'Cracked screen, tired battery or a charging port that only works at an angle — most fixes are done the same day, while you wait.',
-        'tags'  => ['Screens', 'Batteries', 'Charging ports', 'Water damage'],
+        'icon'  => 'phone',
+        'title' => 'Mobile repair',
+        'copy'  => 'Cracked screens, battery replacements, charging and camera issues — fixed fast with genuine parts.',
+        'tags'  => ['Screen & battery replacement', 'Charging and camera fixes'],
         'span'  => 'lg:col-span-4',
         'accent' => true,
     ],
     [
         'slug'  => 'laptop',
-        'title' => 'Laptop & MacBook care',
-        'copy'  => 'Diagnostics, keyboard and screen replacements, SSD and RAM upgrades that make an older machine feel new again.',
-        'tags'  => ['MacBook', 'Windows laptops', 'Upgrades'],
+        'icon'  => 'laptop',
+        'title' => 'Laptop repair',
+        'copy'  => 'Displays, batteries, keyboards, hinges and cooling or fan service for every make and model.',
+        'tags'  => ['Screen, battery & keyboard', 'Cooling and fan service'],
+        'span'  => 'lg:col-span-2',
+        'accent' => false,
+    ],
+    [
+        'slug'  => 'tablet',
+        'icon'  => 'tablet',
+        'title' => 'Tablet repair',
+        'copy'  => 'Glass and digitizer replacements, power and charging ports, and display issues of every kind.',
+        'tags'  => ['Glass & digitizer replacement', 'Power and charging ports'],
         'span'  => 'lg:col-span-2',
         'accent' => false,
     ],
     [
         'slug'  => 'software',
-        'title' => 'Software & data recovery',
-        'copy'  => 'Unlocking, OS reinstalls, virus removal and careful recovery of the photos and files you thought were gone.',
-        'tags'  => ['OS repair', 'Unlocking', 'Data recovery'],
-        'span'  => 'lg:col-span-2',
-        'accent' => false,
-    ],
-    [
-        'slug'  => 'shop',
-        'title' => 'Devices, vapes & accessories',
-        'copy'  => 'Phones, tablets, audio and a curated range of premium vape devices and e-liquids — all genuine stock, all covered by warranty.',
-        'tags'  => ['New & refurbished', 'Vape range', 'Accessories'],
+        'icon'  => 'settings',
+        'title' => 'Software solutions',
+        'copy'  => 'OS troubleshooting, data and backup help, and performance tuning that makes your device feel new.',
+        'tags'  => ['OS troubleshooting & data help', 'Performance tuning'],
         'span'  => 'lg:col-span-4',
         'accent' => true,
     ],
@@ -213,17 +216,16 @@ $process = [
 ];
 
 $promises = [
-    ['title' => 'Our mission', 'copy' => 'Genuine tech, seamless shopping and service that actually answers the phone.'],
-    ['title' => 'Our vision', 'copy' => 'To be the most trusted independent tech destination across the UK.'],
-    ['title' => 'Our values', 'copy' => 'Honesty, reliability and customer satisfaction in everything we do.'],
-    ['title' => 'Our promise', 'copy' => 'Fast delivery, secure shopping and round-the-clock support.'],
+    ['title' => 'Our vision', 'copy' => 'To be the most trusted independent tech repair and retail brand in every community we serve.'],
+    ['title' => 'Our values', 'copy' => 'Honesty, reliability and real care for every customer who walks through our door.'],
+    ['title' => 'Our promise', 'copy' => 'Genuine parts, clear prices and support that answers when you need it most.'],
 ];
 
 $stats = [
-    ['value' => 14, 'suffix' => 'k+', 'label' => 'Devices repaired'],
-    ['value' => 600, 'suffix' => '+', 'label' => 'Happy customers'],
-    ['value' => 30, 'suffix' => 'min', 'label' => 'Average screen fix'],
-    ['value' => 14, 'suffix' => 'yrs', 'label' => 'Serving customers'],
+    ['value' => 165489, 'suffix' => '+', 'label' => 'Devices repaired'],
+    ['value' => 769, 'suffix' => 'K+', 'label' => 'Happy customers'],
+    ['value' => 254, 'suffix' => '+', 'label' => 'Parts in stock'],
+    ['value' => 578, 'suffix' => '+', 'label' => 'Service centers'],
 ];
 
 $shopCategories = [
@@ -235,24 +237,30 @@ $shopCategories = [
 
 $testimonials = [
     [
-        'quote'  => 'My iPhone screen was shattered and I thought it was gone. MrPhone fixed it in under 30 minutes — the quality is amazing and it feels brand new. Truly the best repair service in Oxford.',
+        'quote'  => 'My iPhone screen was shattered and I thought it was gone. MrPhone fixed it in under 30 minutes — the quality is amazing and it feels brand new. Truly the best repair service in town.',
         'title'  => 'The fastest tech repair around',
         'name'   => 'James Anderson',
-        'place'  => 'Oxford, UK',
-        'rating' => 5,
-    ],
-    [
-        'quote'  => 'I\'ve visited many shops, but the collection here is on another level. From the latest devices to an incredible range of e-liquids, they have everything — and the staff really know their stuff.',
-        'title'  => 'Unbeatable vape selection',
-        'name'   => 'Sarah Jenkins',
-        'place'  => 'Abingdon, UK',
+        'initials' => 'JA',
+        'place'  => 'Reading, UK',
+        'label'  => 'Verified customer',
         'rating' => 5,
     ],
     [
         'quote'  => 'I brought my MacBook in with a complicated software issue. They fixed it quickly and the price was more than fair. It\'s hard to find a tech shop you can actually trust — this is the one.',
         'title'  => 'Honest and professional',
+        'name'   => 'Sarah Mitchell',
+        'initials' => 'SM',
+        'place'  => 'London, UK',
+        'label'  => 'Verified customer',
+        'rating' => 5,
+    ],
+    [
+        'quote'  => 'Cracked the screen on my tablet and they had the part in stock. Clear price up front, no hidden charges, and it was ready the same afternoon. Highly recommended.',
+        'title'  => 'Clear price, same-day fix',
         'name'   => 'David Miller',
-        'place'  => 'Reading, UK',
+        'initials' => 'DM',
+        'place'  => 'Abingdon, UK',
+        'label'  => 'Verified customer',
         'rating' => 5,
     ],
 ];
