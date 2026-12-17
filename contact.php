@@ -65,7 +65,7 @@ require __DIR__ . '/includes/page-hero.php';
                 </a>
             </div>
 
-            <div class="reveal mt-6 rounded-2xl border border-line/80 bg-white/[0.015] p-5" style="--delay:200ms">
+            <div class="reveal mt-6 rounded-2xl border border-line/80 bg-ink/[0.03] p-5" style="--delay:200ms">
                 <p class="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.18em] text-cream"><?= icon('clock', 'h-3.5 w-3.5 text-lime') ?> Opening hours</p>
                 <dl class="mt-3 space-y-2 text-xs">
                     <?php foreach ($hours as $slot): ?>
@@ -172,7 +172,7 @@ require __DIR__ . '/includes/page-hero.php';
         </div>
         <div class="mt-7 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             <?php foreach ($stores as $store): ?>
-                <a href="<?= e(tel_href($store['phone'])) ?>" class="flex items-center justify-between gap-3 rounded-xl border border-line/80 bg-ink/40 px-4 py-3 transition hover:border-lime/30">
+                <a href="<?= e(tel_href($store['phone'])) ?>" class="flex items-center justify-between gap-3 rounded-xl border border-line/80 bg-surface/60 px-4 py-3 transition hover:border-lime/30">
                     <span>
                         <span class="block text-sm font-semibold text-cream"><?= e($store['label']) ?></span>
                         <span class="mt-0.5 block text-[11px] text-muted"><?= e($store['area']) ?></span>

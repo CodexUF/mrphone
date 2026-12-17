@@ -93,7 +93,7 @@ require __DIR__ . '/includes/page-hero.php';
                         ['tag', 'Accessories & perfumes', 'Cases, chargers, audio, Arabic perfumes and air fresheners.'],
                     ];
                     foreach ($offers as $i => $offer): ?>
-                        <div class="reveal rounded-2xl border border-line/80 bg-ink/50 p-5" style="--delay: <?= 50 * $i ?>ms">
+                        <div class="reveal rounded-2xl border border-line/80 bg-surface/60 p-5" style="--delay: <?= 50 * $i ?>ms">
                             <div class="flex items-center gap-2 text-lime"><?= icon($offer[0], 'h-4 w-4', 1.7) ?><h3 class="text-sm font-bold text-cream"><?= e($offer[1]) ?></h3></div>
                             <p class="mt-2 text-xs leading-relaxed text-muted"><?= e($offer[2]) ?></p>
                         </div>
@@ -102,7 +102,7 @@ require __DIR__ . '/includes/page-hero.php';
             </div>
         </div>
 
-        <div class="mt-8 flex flex-col gap-4 rounded-2xl border border-line/80 bg-ink/60 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div class="mt-8 flex flex-col gap-4 rounded-2xl border border-line/80 bg-surface/60 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <p class="flex items-start gap-3 text-xs leading-relaxed text-muted sm:items-center">
                 <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-lime/25 text-[10px] font-bold text-lime">18+</span>
                 Vape products are sold in store to customers aged 18 or over. We operate a strict challenge-25 policy.

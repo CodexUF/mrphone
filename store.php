@@ -135,7 +135,7 @@ require __DIR__ . '/includes/header.php';
 
         <div class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <?php foreach ($storeServices as $i => $service): ?>
-                <div class="reveal rounded-2xl border border-line/80 bg-white/[0.015] p-5 transition hover:border-lime/25" style="--delay: <?= 35 * $i ?>ms">
+                <div class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-5 transition hover:border-lime/25" style="--delay: <?= 35 * $i ?>ms">
                     <span class="text-lime"><?= icon($service['icon'], 'h-5 w-5', 1.7) ?></span>
                     <h3 class="mt-4 text-sm font-bold"><?= e($service['title']) ?></h3>
                     <p class="mt-2 text-xs leading-relaxed text-muted"><?= e($service['copy']) ?></p>
@@ -161,9 +161,9 @@ require __DIR__ . '/includes/header.php';
 
         <div class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             <?php foreach ($commonIssues as $i => $issue): ?>
-                <div class="reveal rounded-2xl border border-line/80 bg-ink/60 p-5" style="--delay: <?= 40 * $i ?>ms">
+                <div class="reveal rounded-2xl border border-line/80 bg-surface/60 p-5" style="--delay: <?= 40 * $i ?>ms">
                     <div class="flex items-center gap-3">
-                        <span class="grid h-9 w-9 place-items-center rounded-lg border border-white/10 bg-white/[0.04] text-lime"><?= icon($issue['icon'], 'h-4 w-4', 1.7) ?></span>
+                        <span class="grid h-9 w-9 place-items-center rounded-lg border border-line bg-ink/[0.03] text-lime"><?= icon($issue['icon'], 'h-4 w-4', 1.7) ?></span>
                         <h3 class="text-sm font-bold"><?= e($issue['title']) ?></h3>
                     </div>
                     <p class="mt-3 text-xs leading-relaxed text-muted"><?= e($issue['copy']) ?></p>
@@ -177,7 +177,7 @@ require __DIR__ . '/includes/header.php';
 <section class="py-20 sm:py-24">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
         <div class="grid gap-4 lg:grid-cols-3">
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7">
                 <span class="icon-tile"><?= icon('plug', 'h-5 w-5', 1.7) ?></span>
                 <h2 class="mt-5 text-xl font-bold">Mobile accessories</h2>
                 <p class="mt-3 text-sm leading-relaxed text-muted">High-quality accessories that protect your devices and improve everyday convenience.</p>
@@ -188,7 +188,7 @@ require __DIR__ . '/includes/header.php';
                 </ul>
             </article>
 
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7" style="--delay:70ms">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7" style="--delay:70ms">
                 <span class="icon-tile"><?= icon('vape', 'h-5 w-5', 1.7) ?></span>
                 <h2 class="mt-5 text-xl font-bold">Vape products</h2>
                 <p class="mt-3 text-sm leading-relaxed text-muted">A range of vape devices and accessories for adult customers, with guidance on hand.</p>
@@ -200,7 +200,7 @@ require __DIR__ . '/includes/header.php';
                 <p class="mt-4 text-[11px] leading-relaxed text-lime/80">18+ only. Strict challenge-25 policy in store.</p>
             </article>
 
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7" style="--delay:140ms">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7" style="--delay:140ms">
                 <span class="icon-tile"><?= icon('sparkle', 'h-5 w-5', 1.7) ?></span>
                 <h2 class="mt-5 text-xl font-bold">Perfumes &amp; home</h2>
                 <p class="mt-3 text-sm leading-relaxed text-muted">Discover premium long-lasting fragrances inspired by luxury Dubai scents.</p>
@@ -224,7 +224,7 @@ require __DIR__ . '/includes/header.php';
         <div class="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             <?php foreach ($stores as $other): ?>
                 <?php if ($other['slug'] === $store['slug']) continue; ?>
-                <a href="<?= e(store_url($other['slug'])) ?>" class="flex items-center justify-between gap-3 rounded-xl border border-line/80 bg-ink/40 px-4 py-3 text-sm transition hover:border-lime/30 hover:bg-white/[0.03]">
+                <a href="<?= e(store_url($other['slug'])) ?>" class="flex items-center justify-between gap-3 rounded-xl border border-line/80 bg-surface/50 px-4 py-3 text-sm transition hover:border-lime/30 hover:bg-ink/[0.04]">
                     <span class="font-medium"><?= e($other['label']) ?></span>
                     <?= icon('arrow-up-right', 'h-3.5 w-3.5 text-muted') ?>
                 </a>

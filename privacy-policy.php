@@ -21,7 +21,7 @@ require __DIR__ . '/includes/page-hero.php';
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
         <div class="grid gap-12 lg:grid-cols-12">
             <aside class="lg:col-span-4">
-                <div class="sticky top-28 rounded-2xl border border-line/80 bg-white/[0.015] p-6">
+                <div class="sticky top-28 rounded-2xl border border-line/80 bg-ink/[0.03] p-6">
                     <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">Last updated</p>
                     <p class="mt-2 text-sm font-semibold">December 2026</p>
 

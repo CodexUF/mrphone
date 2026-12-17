@@ -15,13 +15,13 @@ $currentPage = $currentPage ?? 'home';
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle) ?> · <?= e($site['name']) ?></title>
     <meta name="description" content="<?= e($pageDescription) ?>">
-    <meta name="theme-color" content="#08090a">
+    <meta name="theme-color" content="#fbfaf3">
     <meta property="og:title" content="<?= e($pageTitle) ?> · <?= e($site['name']) ?>">
     <meta property="og:description" content="<?= e($pageDescription) ?>">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_GB">
 
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23c8f751'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%2308090a'%3EMP%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23facc15'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='25' font-weight='700' text-anchor='middle' fill='%231b1810'%3EMP%3C/text%3E%3C/svg%3E">
 
     <script>document.documentElement.classList.add('js');</script>
 
@@ -35,14 +35,15 @@ $currentPage = $currentPage ?? 'home';
             theme: {
                 extend: {
                     colors: {
-                        ink: '#08090a',
-                        surface: '#101214',
-                        raised: '#16191c',
-                        line: '#23272b',
-                        lime: '#c8f751',
-                        'lime-deep': '#a5d92f',
-                        cream: '#f5f3ee',
-                        muted: '#9aa1a8'
+                        ink: '#1b1810',
+                        paper: '#fbfaf3',
+                        surface: '#f4f1e4',
+                        raised: '#ffffff',
+                        line: '#e7e1d0',
+                        lime: '#facc15',
+                        'lime-deep': '#eab308',
+                        cream: '#201c14',
+                        muted: '#6b6656'
                     },
                     fontFamily: {
                         sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
@@ -57,7 +58,7 @@ $currentPage = $currentPage ?? 'home';
     </script>
     <link rel="stylesheet" href="<?= e(asset('assets/css/custom.css')) ?>">
 </head>
-<body class="bg-ink font-sans text-cream antialiased selection:bg-lime selection:text-ink">
+<body class="bg-paper font-sans text-cream antialiased selection:bg-lime selection:text-ink">
 
 <a href="#main" class="skip-link">Skip to content</a>
 
@@ -102,7 +103,7 @@ $currentPage = $currentPage ?? 'home';
                 <?php if (!empty($item['children'])): ?>
                     <div class="relative" data-dropdown>
                         <button type="button"
-                                class="nav-link flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-medium text-muted transition hover:bg-white/5 hover:text-cream <?= page_is($item['key']) ? 'is-active' : '' ?>"
+                                class="nav-link flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-medium text-muted transition hover:bg-ink/5 hover:text-cream <?= page_is($item['key']) ? 'is-active' : '' ?>"
                                 aria-expanded="false"
                                 aria-controls="stores-dropdown"
                                 data-dropdown-toggle>
@@ -118,7 +119,7 @@ $currentPage = $currentPage ?? 'home';
                             <div class="grid grid-cols-2 gap-1">
                                 <?php foreach ($stores as $store): ?>
                                     <a href="<?= e(store_url($store['slug'])) ?>" class="dropdown-link group">
-                                        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line bg-white/[0.03] text-[10px] font-bold text-lime transition group-hover:border-lime/40 group-hover:bg-lime group-hover:text-ink">
+                                        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line bg-ink/[0.03] text-[10px] font-bold text-lime transition group-hover:border-lime/40 group-hover:bg-lime group-hover:text-ink">
                                             <?= e(substr($store['label'], 0, 1)) ?>
                                         </span>
                                         <span class="min-w-0">
@@ -139,7 +140,7 @@ $currentPage = $currentPage ?? 'home';
                     </div>
                 <?php else: ?>
                     <a href="<?= e($item['href']) ?>"
-                       class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-muted transition hover:bg-white/5 hover:text-cream <?= page_is($item['key']) ? 'is-active' : '' ?>"
+                       class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-muted transition hover:bg-ink/5 hover:text-cream <?= page_is($item['key']) ? 'is-active' : '' ?>"
                        <?= page_is($item['key']) ? 'aria-current="page"' : '' ?>>
                         <?= e($item['label']) ?>
                     </a>
@@ -173,7 +174,7 @@ $currentPage = $currentPage ?? 'home';
                 </summary>
                 <div class="grid grid-cols-1 gap-1 pb-4 sm:grid-cols-2">
                     <?php foreach ($stores as $store): ?>
-                        <a href="<?= e(store_url($store['slug'])) ?>" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm text-muted transition hover:bg-white/5 hover:text-cream">
+                        <a href="<?= e(store_url($store['slug'])) ?>" class="flex items-center justify-between rounded-xl px-3 py-2.5 text-sm text-muted transition hover:bg-ink/5 hover:text-cream">
                             <span><?= e($store['label']) ?></span>
                             <span class="text-[10px] uppercase tracking-[0.14em] text-muted/60"><?= e($store['area']) ?></span>
                         </a>

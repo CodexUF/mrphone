@@ -33,7 +33,7 @@ require __DIR__ . '/includes/page-hero.php';
                     ['keyboard', 'Keyboard'],
                 ];
                 foreach ($deviceTypes as $i => $device): ?>
-                    <div class="reveal flex flex-col items-center gap-2 rounded-xl border border-line/70 bg-ink/40 px-2 py-4 text-center transition hover:border-lime/30" style="--delay: <?= 40 * $i ?>ms">
+                    <div class="reveal flex flex-col items-center gap-2 rounded-xl border border-line/70 bg-surface/50 px-2 py-4 text-center transition hover:border-lime/30" style="--delay: <?= 40 * $i ?>ms">
                         <span class="text-lime"><?= icon($device[0], 'h-5 w-5', 1.6) ?></span>
                         <span class="text-[11px] font-semibold text-cream"><?= e($device[1]) ?></span>
                     </div>
@@ -67,7 +67,7 @@ require __DIR__ . '/includes/page-hero.php';
                     ['Charging & audio repairs', 'Port issues and speaker problems solved fast.'],
                 ];
                 foreach ($phonePoints as $i => $point): ?>
-                    <li class="reveal flex gap-3 rounded-xl border border-line/60 bg-white/[0.015] p-4" style="--delay: <?= 50 * $i ?>ms">
+                    <li class="reveal flex gap-3 rounded-xl border border-line/60 bg-ink/[0.03] p-4" style="--delay: <?= 50 * $i ?>ms">
                         <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-lime/15 text-lime"><?= icon('check', 'h-3.5 w-3.5', 2.6) ?></span>
                         <p class="text-sm leading-relaxed text-muted"><strong class="font-semibold text-cream"><?= e($point[0]) ?>:</strong> <?= e($point[1]) ?></p>
                     </li>
@@ -117,7 +117,7 @@ require __DIR__ . '/includes/page-hero.php';
 <section class="border-y border-line/70 bg-surface/30 py-20 sm:py-28">
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
         <div class="grid gap-4 lg:grid-cols-2">
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7 transition hover:border-lime/25 sm:p-9">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7 transition hover:border-lime/25 sm:p-9">
                 <span class="icon-tile"><?= icon('laptop', 'h-5 w-5', 1.7) ?></span>
                 <h2 class="mt-6 text-2xl font-bold tracking-tight">Expert laptop repair services</h2>
                 <p class="mt-4 text-sm leading-relaxed text-muted">
@@ -132,7 +132,7 @@ require __DIR__ . '/includes/page-hero.php';
                 </ul>
             </article>
 
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7 transition hover:border-lime/25 sm:p-9" style="--delay:80ms">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7 transition hover:border-lime/25 sm:p-9" style="--delay:80ms">
                 <span class="icon-tile"><?= icon('cpu', 'h-5 w-5', 1.7) ?></span>
                 <h2 class="mt-6 text-2xl font-bold tracking-tight">Hardware &amp; software support</h2>
                 <p class="mt-4 text-sm leading-relaxed text-muted">
@@ -202,7 +202,7 @@ require __DIR__ . '/includes/page-hero.php';
                 ['heart', 'Real aftercare', 'A warranty on every repair and a team that answers the phone afterwards.'],
             ];
             foreach ($whyUs as $i => $reason): ?>
-                <div class="reveal rounded-2xl border border-line/80 bg-ink/50 p-6" style="--delay: <?= 50 * $i ?>ms">
+                <div class="reveal rounded-2xl border border-line/80 bg-surface/60 p-6" style="--delay: <?= 50 * $i ?>ms">
                     <span class="icon-tile"><?= icon($reason[0], 'h-5 w-5', 1.7) ?></span>
                     <h3 class="mt-5 text-base font-bold"><?= e($reason[1]) ?></h3>
                     <p class="mt-2 text-xs leading-relaxed text-muted"><?= e($reason[2]) ?></p>

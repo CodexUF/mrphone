@@ -79,8 +79,8 @@ $flagship = $stores[0];
         </div>
 
         <div class="mt-14 select-none overflow-hidden" aria-hidden="true">
-            <p class="whitespace-nowrap text-center font-extrabold leading-[0.8] tracking-tightest text-white/[0.045] text-[19vw] md:text-[15rem]">
-                MRPHONE<span class="text-lime/20">.</span>
+            <p class="whitespace-nowrap text-center font-extrabold leading-[0.8] tracking-tightest text-ink/[0.05] text-[19vw] md:text-[15rem]">
+                MRPHONE<span class="text-ink/20">.</span>
             </p>
         </div>
 
@@ -95,7 +95,7 @@ $flagship = $stores[0];
     </div>
 </footer>
 
-<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line/80 bg-ink/90 px-4 py-3 backdrop-blur-xl md:hidden" style="padding-bottom: max(0.75rem, env(safe-area-inset-bottom));">
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line/80 bg-paper/90 px-4 py-3 backdrop-blur-xl md:hidden" style="padding-bottom: max(0.75rem, env(safe-area-inset-bottom));">
     <div class="flex items-center gap-3">
         <a href="<?= e(whatsapp_href()) ?>" target="_blank" rel="noopener" class="btn btn-ghost flex-1 justify-center"><?= icon('whatsapp', 'h-4 w-4') ?> Chat</a>
         <a href="contact.php" class="btn btn-primary flex-[1.4] justify-center">Book a repair</a>

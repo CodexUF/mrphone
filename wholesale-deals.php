@@ -45,7 +45,7 @@ require __DIR__ . '/includes/page-hero.php';
                 ['shield', 'Certified products', 'Verified, warranted inventory with transparent grading.'],
             ];
             foreach ($benefits as $i => $benefit): ?>
-                <article class="reveal rounded-2xl border border-line/80 bg-white/[0.015] p-6 transition hover:border-lime/25" style="--delay: <?= 40 * $i ?>ms">
+                <article class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-6 transition hover:border-lime/25" style="--delay: <?= 40 * $i ?>ms">
                     <span class="icon-tile"><?= icon($benefit[0], 'h-5 w-5', 1.7) ?></span>
                     <h3 class="mt-5 text-base font-bold"><?= e($benefit[1]) ?></h3>
                     <p class="mt-2 text-xs leading-relaxed text-muted"><?= e($benefit[2]) ?></p>
@@ -88,8 +88,8 @@ require __DIR__ . '/includes/page-hero.php';
                 ['cpu', 'Repair parts', 'Screens, batteries, charging ports, tools and board-level components.'],
             ];
             foreach ($categories as $i => $category): ?>
-                <div class="reveal flex items-start gap-4 rounded-2xl border border-line/80 bg-ink/50 p-5" style="--delay: <?= 40 * $i ?>ms">
-                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-lime"><?= icon($category[0], 'h-4 w-4', 1.7) ?></span>
+                <div class="reveal flex items-start gap-4 rounded-2xl border border-line/80 bg-surface/60 p-5" style="--delay: <?= 40 * $i ?>ms">
+                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-line bg-ink/[0.03] text-lime"><?= icon($category[0], 'h-4 w-4', 1.7) ?></span>
                     <div>
                         <h3 class="text-sm font-bold"><?= e($category[1]) ?></h3>
                         <p class="mt-1.5 text-xs leading-relaxed text-muted"><?= e($category[2]) ?></p>
@@ -185,7 +185,7 @@ require __DIR__ . '/includes/page-hero.php';
                         <span class="field-label">What products are you looking for? <span class="text-lime">*</span></span>
                         <div class="grid gap-2 sm:grid-cols-3">
                             <?php foreach (['Mobile phones', 'Laptops', 'Tablets', 'Smart watches', 'Accessories', 'Bulk repair parts'] as $product): ?>
-                                <label class="flex cursor-pointer items-center gap-2 rounded-lg border border-line bg-white/[0.02] px-3 py-2.5 text-xs text-muted transition hover:border-lime/30 hover:text-cream">
+                                <label class="flex cursor-pointer items-center gap-2 rounded-lg border border-line bg-ink/[0.03] px-3 py-2.5 text-xs text-muted transition hover:border-lime/30 hover:text-cream">
                                     <input class="h-3.5 w-3.5 shrink-0 rounded border-line bg-transparent accent-lime" type="checkbox" name="products[]" value="<?= e($product) ?>">
                                     <?= e($product) ?>
                                 </label>

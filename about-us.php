@@ -41,7 +41,7 @@ require __DIR__ . '/includes/page-hero.php';
 
             <div class="mt-9 grid gap-4 sm:grid-cols-3">
                 <?php foreach ([['15+', 'Years of experience'], ['9', 'UK stores'], ['100%', 'Customer satisfaction goal']] as $i => $fact): ?>
-                    <div class="reveal rounded-2xl border border-line/80 bg-white/[0.015] p-5" style="--delay: <?= 60 * $i ?>ms">
+                    <div class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-5" style="--delay: <?= 60 * $i ?>ms">
                         <p class="text-3xl font-extrabold tracking-tightest"><?= e($fact[0]) ?></p>
                         <p class="mt-1 text-[11px] uppercase tracking-[0.14em] text-muted"><?= e($fact[1]) ?></p>
                     </div>
@@ -94,7 +94,7 @@ require __DIR__ . '/includes/page-hero.php';
         </div>
 
         <div class="mt-12 grid gap-4 lg:grid-cols-3">
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7 sm:p-8">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7 sm:p-8">
                 <span class="icon-tile"><?= icon('heart', 'h-5 w-5', 1.7) ?></span>
                 <h3 class="mt-6 text-xl font-bold">Our mission</h3>
                 <p class="mt-3 text-sm leading-relaxed text-muted">
@@ -103,7 +103,7 @@ require __DIR__ . '/includes/page-hero.php';
                     experience for every gadget owner.
                 </p>
             </article>
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7 sm:p-8" style="--delay:80ms">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7 sm:p-8" style="--delay:80ms">
                 <span class="icon-tile"><?= icon('sparkle', 'h-5 w-5', 1.7) ?></span>
                 <h3 class="mt-6 text-xl font-bold">Our vision</h3>
                 <p class="mt-3 text-sm leading-relaxed text-muted">
@@ -111,7 +111,7 @@ require __DIR__ . '/includes/page-hero.php';
                     We envision a world where tech issues never slow you down and quality service is just a click away.
                 </p>
             </article>
-            <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7 sm:p-8" style="--delay:160ms">
+            <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7 sm:p-8" style="--delay:160ms">
                 <span class="icon-tile"><?= icon('tag', 'h-5 w-5', 1.7) ?></span>
                 <h3 class="mt-6 text-xl font-bold">Our goal</h3>
                 <p class="mt-3 text-sm leading-relaxed text-muted">100% customer satisfaction, achieved by:</p>
@@ -145,7 +145,7 @@ require __DIR__ . '/includes/page-hero.php';
                 <?php endforeach; ?>
             </div>
 
-            <div class="reveal mt-9 rounded-2xl border border-line/80 bg-white/[0.015] p-5">
+            <div class="reveal mt-9 rounded-2xl border border-line/80 bg-ink/[0.03] p-5">
                 <div class="flex items-center gap-2 text-lime"><?= icon('shield', 'h-5 w-5') ?><span class="text-sm font-bold text-cream">Why customers choose us</span></div>
                 <p class="mt-2 text-xs leading-relaxed text-muted">
                     Wide selection, affordable prices, trusted brands and fast delivery — in store and across the UK.
@@ -156,7 +156,7 @@ require __DIR__ . '/includes/page-hero.php';
         <div class="lg:col-span-7">
             <div class="space-y-3">
                 <?php foreach ($testimonials as $i => $review): ?>
-                    <article class="reveal rounded-2xl border border-line/80 bg-white/[0.015] p-6 sm:p-7" style="--delay: <?= 60 * $i ?>ms">
+                    <article class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-6 sm:p-7" style="--delay: <?= 60 * $i ?>ms">
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex gap-1 text-lime">
                                 <?php for ($s = 0; $s < $review['rating']; $s++): ?><?= icon('star', 'h-4 w-4') ?><?php endfor; ?>

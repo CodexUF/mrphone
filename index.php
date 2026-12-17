@@ -48,8 +48,8 @@ require __DIR__ . '/includes/header.php';
             <div class="reveal mt-11 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-line/70 pt-7" style="--delay:320ms">
                 <div class="flex items-center gap-3">
                     <div class="flex -space-x-2.5" aria-hidden="true">
-                        <?php foreach (['JA' => 'bg-lime/20 text-lime', 'SJ' => 'bg-blue-400/15 text-blue-200', 'DM' => 'bg-amber-300/15 text-amber-200'] as $initials => $tone): ?>
-                            <span class="grid h-9 w-9 place-items-center rounded-full border border-ink text-[10px] font-bold <?= $tone ?>"><?= e($initials) ?></span>
+                        <?php foreach (['JA' => 'bg-lime/20 text-lime', 'SJ' => 'bg-blue-100 text-blue-700', 'DM' => 'bg-amber-100 text-amber-800'] as $initials => $tone): ?>
+                            <span class="grid h-9 w-9 place-items-center rounded-full border border-paper text-[10px] font-bold <?= $tone ?>"><?= e($initials) ?></span>
                         <?php endforeach; ?>
                     </div>
                     <div>
@@ -101,7 +101,7 @@ require __DIR__ . '/includes/header.php';
 
                         <div class="mt-4">
                             <p class="text-[10px] uppercase tracking-[0.2em] text-white/45">MrPhone · Bench 02</p>
-                            <p class="mt-1 text-base font-bold text-cream">Repair status</p>
+                            <p class="mt-1 text-base font-bold text-white">Repair status</p>
                         </div>
 
                         <div class="mt-2 flex items-center gap-3 rounded-2xl border border-lime/25 bg-lime/10 p-3">
@@ -109,7 +109,7 @@ require __DIR__ . '/includes/header.php';
                                 <?= icon('check', 'h-4 w-4', 2.4) ?>
                             </span>
                             <div>
-                                <p class="text-xs font-bold text-cream">Diagnostics complete</p>
+                                <p class="text-xs font-bold text-white">Diagnostics complete</p>
                                 <p class="text-[10px] text-white/55">No hidden faults found</p>
                             </div>
                         </div>
@@ -173,7 +173,7 @@ require __DIR__ . '/includes/header.php';
             <?php for ($pass = 0; $pass < 2; $pass++): ?>
                 <div class="marquee__track" <?= $pass === 1 ? 'aria-hidden="true"' : '' ?>>
                     <?php foreach ($brands as $brand): ?>
-                        <span class="whitespace-nowrap text-lg font-semibold tracking-tight text-white/25 transition hover:text-white/60"><?= e($brand) ?></span>
+                        <span class="whitespace-nowrap text-lg font-semibold tracking-tight text-ink/30 transition hover:text-ink/70"><?= e($brand) ?></span>
                         <span class="h-1 w-1 shrink-0 rounded-full bg-lime/40"></span>
                     <?php endforeach; ?>
                 </div>
@@ -251,7 +251,7 @@ require __DIR__ . '/includes/header.php';
                     what it costs and when it will be ready.
                 </p>
 
-                <div class="reveal mt-8 flex items-center gap-3 rounded-2xl border border-line bg-ink/60 p-4" style="--delay:200ms">
+                <div class="reveal mt-8 flex items-center gap-3 rounded-2xl border border-line bg-surface/60 p-4" style="--delay:200ms">
                     <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-lime/15 text-lime">
                         <?= icon('call', 'h-4 w-4', 1.8) ?>
                     </span>
@@ -266,7 +266,7 @@ require __DIR__ . '/includes/header.php';
         <div class="lg:col-span-7">
             <ol class="relative space-y-3">
                 <?php foreach ($process as $i => $step): ?>
-                    <li class="reveal group relative flex gap-5 rounded-2xl border border-line/80 bg-white/[0.015] p-5 transition hover:border-lime/30 hover:bg-white/[0.035] sm:gap-7 sm:p-7" style="--delay: <?= 70 * $i ?>ms">
+                    <li class="reveal group relative flex gap-5 rounded-2xl border border-line/80 bg-ink/[0.03] p-5 transition hover:border-lime/30 hover:bg-ink/[0.05] sm:gap-7 sm:p-7" style="--delay: <?= 70 * $i ?>ms">
                         <span class="font-display text-3xl italic leading-none text-lime/50 transition group-hover:text-lime sm:text-4xl"><?= e($step['step']) ?></span>
                         <div>
                             <h3 class="text-base font-bold tracking-tight sm:text-lg"><?= e($step['title']) ?></h3>
@@ -298,7 +298,7 @@ require __DIR__ . '/includes/header.php';
 
             <div class="mt-9 grid gap-3 sm:grid-cols-2">
                 <?php foreach ($promises as $i => $promise): ?>
-                    <div class="reveal rounded-2xl border border-line/80 bg-white/[0.015] p-5 transition hover:border-lime/25" style="--delay: <?= 60 * $i ?>ms">
+                    <div class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-5 transition hover:border-lime/25" style="--delay: <?= 60 * $i ?>ms">
                         <div class="flex items-center gap-2 text-lime">
                             <?= icon('check', 'h-4 w-4', 2.4) ?>
                             <h3 class="text-sm font-bold text-cream"><?= e($promise['title']) ?></h3>
@@ -329,7 +329,7 @@ require __DIR__ . '/includes/header.php';
                         <?php endforeach; ?>
                     </div>
 
-                    <div class="mt-10 rounded-2xl border border-line/80 bg-ink/50 p-5">
+                    <div class="mt-10 rounded-2xl border border-line/80 bg-surface/60 p-5">
                         <div class="flex gap-1 text-lime">
                             <?php for ($i = 0; $i < 5; $i++): ?><?= icon('star', 'h-4 w-4') ?><?php endfor; ?>
                         </div>
@@ -367,12 +367,12 @@ require __DIR__ . '/includes/header.php';
 
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <?php foreach ($shopCategories as $i => $category): ?>
-                <article class="reveal group relative flex min-h-[19rem] flex-col justify-end overflow-hidden rounded-2xl border border-line/80 bg-ink/60 p-6 transition duration-500 hover:border-lime/30" style="--delay: <?= 60 * $i ?>ms">
-                    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_10%,rgba(200,247,81,0.12),transparent_60%)] opacity-60 transition duration-500 group-hover:opacity-100" aria-hidden="true"></div>
+                <article class="reveal group relative flex min-h-[19rem] flex-col justify-end overflow-hidden rounded-2xl border border-line/80 bg-surface/60 p-6 transition duration-500 hover:border-lime/30" style="--delay: <?= 60 * $i ?>ms">
+                    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_10%,rgba(250,204,21,0.18),transparent_60%)] opacity-60 transition duration-500 group-hover:opacity-100" aria-hidden="true"></div>
                     <span class="absolute right-5 top-5 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted/60">0<?= $i + 1 ?></span>
 
                     <div class="relative mb-auto mt-4 flex justify-center py-6">
-                        <span class="grid h-24 w-24 place-items-center rounded-3xl border border-white/10 bg-white/[0.04] text-lime shadow-inner transition duration-500 group-hover:-translate-y-1 group-hover:bg-lime group-hover:text-ink">
+                        <span class="grid h-24 w-24 place-items-center rounded-3xl border border-line bg-ink/[0.03] text-lime shadow-inner transition duration-500 group-hover:-translate-y-1 group-hover:bg-lime group-hover:text-ink">
                             <?= icon($category['icon'], 'h-9 w-9', 1.3) ?>
                         </span>
                     </div>
@@ -388,7 +388,7 @@ require __DIR__ . '/includes/header.php';
             <?php endforeach; ?>
         </div>
 
-        <div class="reveal mt-4 flex flex-col gap-4 rounded-2xl border border-line/80 bg-ink/60 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div class="reveal mt-4 flex flex-col gap-4 rounded-2xl border border-line/80 bg-surface/60 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <p class="flex items-start gap-3 text-xs leading-relaxed text-muted sm:items-center">
                 <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-lime/25 text-[10px] font-bold text-lime">18+</span>
                 Vape products are sold in store to customers aged 18 or over. We operate a strict challenge-25 policy.
@@ -484,7 +484,7 @@ require __DIR__ . '/includes/header.php';
                 Anything else on your mind? Give the shop a ring — a real person will pick up during opening hours.
             </p>
 
-            <a href="<?= e(tel_href($site['phone'])) ?>" class="reveal mt-7 inline-flex items-center gap-3 rounded-2xl border border-line bg-ink/60 p-4 pr-5 transition hover:border-lime/40" style="--delay:200ms">
+            <a href="<?= e(tel_href($site['phone'])) ?>" class="reveal mt-7 inline-flex items-center gap-3 rounded-2xl border border-line bg-surface/60 p-4 pr-5 transition hover:border-lime/40" style="--delay:200ms">
                 <span class="grid h-10 w-10 place-items-center rounded-full bg-lime text-ink"><?= icon('call', 'h-4 w-4', 2) ?></span>
                 <span>
                     <span class="block text-[10px] uppercase tracking-[0.18em] text-muted">Call the shop</span>
@@ -519,7 +519,7 @@ require __DIR__ . '/includes/header.php';
         <div class="grid gap-4 lg:grid-cols-12">
             
             <div class="reveal relative overflow-hidden rounded-3xl border border-line bg-surface/70 p-7 sm:p-9 lg:col-span-5">
-                <div class="pointer-events-none absolute inset-x-0 top-0 h-40 bg-[radial-gradient(ellipse_at_top,rgba(200,247,81,0.14),transparent_65%)]" aria-hidden="true"></div>
+                <div class="pointer-events-none absolute inset-x-0 top-0 h-40 bg-[radial-gradient(ellipse_at_top,rgba(250,204,21,0.18),transparent_65%)]" aria-hidden="true"></div>
 
                 <div class="relative">
                     <p class="eyebrow">Visit us</p>
@@ -553,7 +553,7 @@ require __DIR__ . '/includes/header.php';
                         </li>
                     </ul>
 
-                    <div class="mt-8 rounded-2xl border border-line/80 bg-ink/50 p-4">
+                    <div class="mt-8 rounded-2xl border border-line/80 bg-surface/60 p-4">
                         <p class="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.18em] text-cream">
                             <?= icon('clock', 'h-3.5 w-3.5 text-lime') ?> Opening hours
                         </p>

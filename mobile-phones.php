@@ -49,7 +49,7 @@ require __DIR__ . '/includes/page-hero.php';
                             <p class="text-[10px] uppercase tracking-[0.18em] text-muted"><?= e($brand[1]) ?></p>
                             <h3 class="mt-2 text-2xl font-bold tracking-tight"><?= e($brand[0]) ?></h3>
                         </div>
-                        <span class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04] text-lime"><?= icon('phone', 'h-4 w-4', 1.7) ?></span>
+                        <span class="grid h-10 w-10 place-items-center rounded-xl border border-line bg-ink/[0.03] text-lime"><?= icon('phone', 'h-4 w-4', 1.7) ?></span>
                     </div>
                     <p class="relative mt-4 text-sm leading-relaxed text-muted"><?= e($brand[2]) ?></p>
                     <a href="contact.php" class="relative mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-cream transition hover:text-lime">
@@ -80,7 +80,7 @@ require __DIR__ . '/includes/page-hero.php';
                 ['phone', 'Trade in or sell', 'Bring your old phone in for a fair valuation. Working or not, we will make an offer on the spot.'],
             ];
             foreach ($options as $i => $option): ?>
-                <article class="reveal rounded-2xl border border-line/80 bg-ink/50 p-7" style="--delay: <?= 70 * $i ?>ms">
+                <article class="reveal rounded-2xl border border-line/80 bg-surface/60 p-7" style="--delay: <?= 70 * $i ?>ms">
                     <span class="icon-tile"><?= icon($option[0], 'h-5 w-5', 1.7) ?></span>
                     <h3 class="mt-5 text-xl font-bold"><?= e($option[1]) ?></h3>
                     <p class="mt-3 text-sm leading-relaxed text-muted"><?= e($option[2]) ?></p>
@@ -97,7 +97,7 @@ require __DIR__ . '/includes/page-hero.php';
                 ['heart', 'Aftercare', 'Help with settings and transfers after you leave.'],
             ];
             foreach ($included as $i => $item): ?>
-                <div class="reveal flex items-start gap-3 rounded-2xl border border-line/70 bg-ink/40 p-4" style="--delay: <?= 40 * $i ?>ms">
+                <div class="reveal flex items-start gap-3 rounded-2xl border border-line/70 bg-surface/50 p-4" style="--delay: <?= 40 * $i ?>ms">
                     <span class="mt-0.5 text-lime"><?= icon($item[0], 'h-4 w-4', 1.8) ?></span>
                     <div>
                         <p class="text-xs font-bold"><?= e($item[1]) ?></p>
@@ -129,7 +129,7 @@ require __DIR__ . '/includes/page-hero.php';
         </div>
 
         <div class="lg:col-span-6">
-            <div class="overflow-hidden rounded-2xl border border-line/80 bg-ink/50">
+            <div class="overflow-hidden rounded-2xl border border-line/80 bg-surface/60">
                 <div class="flex items-center justify-between border-b border-line/70 px-5 py-4">
                     <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">Call a shop directly</p>
                     <?= icon('call', 'h-4 w-4 text-lime') ?>
@@ -137,7 +137,7 @@ require __DIR__ . '/includes/page-hero.php';
                 <ul class="divide-y divide-line/70">
                     <?php foreach (array_slice($stores, 0, 5) as $store): ?>
                         <li>
-                            <a href="<?= e(tel_href($store['phone'])) ?>" class="flex items-center justify-between gap-4 px-5 py-3.5 transition hover:bg-white/[0.03]">
+                            <a href="<?= e(tel_href($store['phone'])) ?>" class="flex items-center justify-between gap-4 px-5 py-3.5 transition hover:bg-ink/[0.04]">
                                 <span>
                                     <span class="block text-sm font-semibold text-cream"><?= e($store['label']) ?></span>
                                     <span class="mt-0.5 block text-[11px] text-muted"><?= e($store['area']) ?></span>
