@@ -16,7 +16,7 @@ require __DIR__ . '/includes/header.php';
 <section id="top" class="relative bg-paper pb-16 pt-10 sm:pt-14 lg:pb-20 lg:pt-20">
     <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div class="lg:col-span-6">
-            <h1 class="reveal text-[2.7rem] font-extrabold leading-[1.02] tracking-tightest text-cream sm:text-6xl lg:text-[4.4rem]">
+            <h1 class="reveal text-[2rem] font-extrabold leading-[1.05] tracking-tightest text-cream sm:text-4xl lg:text-[3rem]">
                 Expert Device Repair<br class="hidden sm:block">
                 <span class="text-lime">You Can Trust.</span>
             </h1>
@@ -26,15 +26,30 @@ require __DIR__ . '/includes/header.php';
                 technicians using genuine parts, with an honest price before any work starts.
             </p>
 
-            <div class="reveal mt-8 flex flex-wrap items-center gap-3" style="--delay:160ms">
+            <div class="reveal mt-8" style="--delay:160ms">
                 <a href="contact.php" class="btn btn-primary px-6 py-4 text-[0.95rem]">
                     <?= icon('calendar', 'h-4 w-4') ?>
                     Book a repair
                 </a>
-                <a href="mrphone-shop.php" class="btn btn-ghost px-6 py-4 text-[0.95rem]">
-                    <?= icon('pin', 'h-4 w-4') ?>
-                    Find a store
-                </a>
+
+                <div class="mt-6 max-w-xl rounded-2xl border border-line bg-surface p-4 sm:p-5">
+                    <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Find a store</p>
+                    <ul class="mt-3 space-y-3">
+                        <?php foreach (array_slice($stores, 0, 2) as $store): ?>
+                            <li class="flex items-start gap-2.5 text-sm leading-snug">
+                                <span class="mt-0.5 text-lime"><?= icon('pin', 'h-4 w-4', 2) ?></span>
+                                <span>
+                                    <a href="<?= e(store_url($store['slug'])) ?>" class="font-bold text-cream transition hover:text-lime"><?= e($store['name']) ?></a>
+                                    <span class="block text-muted"><?= e($store['address']) ?></span>
+                                </span>
+                            </li>
+                        <?php endforeach; ?>
+                    </ul>
+                    <a href="mrphone-shop.php" class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-cream transition hover:text-lime">
+                        More stores
+                        <?= icon('arrow-right', 'h-3.5 w-3.5', 2.2) ?>
+                    </a>
+                </div>
             </div>
 
             <ul class="reveal mt-9 flex flex-wrap items-center gap-x-7 gap-y-3 border-t border-line pt-6 text-sm font-medium text-cream" style="--delay:240ms">
@@ -342,5 +357,10 @@ require __DIR__ . '/includes/header.php';
         </div>
     </div>
 </section>
+
+<!-- Floating WhatsApp button -->
+<a href="<?= e(whatsapp_href('Hi MrPhone, I would like some help with a device.')) ?>" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with MrPhone on WhatsApp">
+    <?= icon('whatsapp', 'h-6 w-6', 1.9) ?>
+</a>
 
 <?php require __DIR__ . '/includes/footer.php'; ?>

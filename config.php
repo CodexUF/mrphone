@@ -126,9 +126,8 @@ $stores = [
 $nav = [
     ['label' => 'Home', 'href' => 'index.php', 'key' => 'home'],
     ['label' => 'Repair shop', 'href' => 'repairs-servicing.php', 'key' => 'repairs'],
-    ['label' => 'Repair status', 'href' => 'repair-status.php', 'key' => 'status'],
-    ['label' => 'About us', 'href' => 'about-us.php', 'key' => 'about'],
     ['label' => 'Products store', 'href' => 'mobile-phones.php', 'key' => 'phones'],
+    ['label' => 'About us', 'href' => 'about-us.php', 'key' => 'about'],
 ];
 
 $brands = ['Apple', 'Samsung', 'Google Pixel', 'OnePlus', 'MacBook', 'Dell', 'Sony', 'Honor', 'Xiaomi'];
