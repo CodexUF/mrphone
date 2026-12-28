@@ -125,8 +125,8 @@ $stores = [
 
 $nav = [
     ['label' => 'Home', 'href' => 'index.php', 'key' => 'home'],
-    ['label' => 'Repair shop', 'href' => 'repairs-servicing.php', 'key' => 'repairs'],
-    ['label' => 'Products store', 'href' => 'mobile-phones.php', 'key' => 'phones'],
+    ['label' => 'Repair ', 'href' => 'repairs-servicing.php', 'key' => 'repairs'],
+    ['label' => 'Sale and Purchase', 'href' => 'mobile-phones.php', 'key' => 'phones'],
     ['label' => 'About us', 'href' => 'about-us.php', 'key' => 'about'],
 ];
 
