@@ -364,6 +364,24 @@
     }
 
     /* ------------------------------------------------------------------
+       Store gallery (fades between shop photos every 3 seconds)
+       ------------------------------------------------------------------ */
+    var galleries = Array.prototype.slice.call(document.querySelectorAll('[data-gallery]'));
+
+    galleries.forEach(function (gallery) {
+        var images = Array.prototype.slice.call(gallery.querySelectorAll('.store-gallery__img'));
+        if (images.length < 2) return;
+
+        var active = 0;
+        window.setInterval(function () {
+            if (document.hidden) return;
+            images[active].classList.remove('is-active');
+            active = (active + 1) % images.length;
+            images[active].classList.add('is-active');
+        }, 3000);
+    });
+
+    /* ------------------------------------------------------------------
        Enquiry forms (repair, complaint and wholesale)
        ------------------------------------------------------------------ */
     var forms = document.querySelectorAll('form[data-ajax-form]');

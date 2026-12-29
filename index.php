@@ -21,8 +21,8 @@ require __DIR__ . '/includes/header.php';
                 <span class="text-lime">You Can Trust.</span>
             </h1>
 
-            <p class="reveal mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg" style="--delay:80ms">
-                Fast, reliable repairs for screens, batteries, and power or boot issues — handled by experienced
+            <p class="reveal mt-6 max-w-xl text-[12px] leading-relaxed text-muted sm:text-lg" style="--delay:80ms">
+                Fast, reliable repairs for screens, batteries, and power or boot issues  handled by experienced
                 technicians using genuine parts, with an honest price before any work starts.
             </p>
 
@@ -65,7 +65,7 @@ require __DIR__ . '/includes/header.php';
         <div class="reveal relative lg:col-span-6" style="--delay:160ms">
             <div class="relative overflow-hidden rounded-3xl border border-line bg-surface">
                 <img
-                    src="https://www.codebuff.com/api/v1/generate-image/25e12c1e-6017-4737-bde2-33c3f677393f.jpg"
+                    src="../assets/imgs/1.jpeg"
                     alt="Technician repairing a device at a workbench"
                     class="h-[22rem] w-full object-cover sm:h-[28rem] lg:h-[31rem]"
                     loading="eager"

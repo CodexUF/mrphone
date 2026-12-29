@@ -5,7 +5,7 @@ require_once __DIR__ . '/../config.php';
 require_once __DIR__ . '/icons.php';
 
 $pageTitle = $pageTitle ?? 'Phone, laptop & MacBook repairs';
-$pageDescription = $pageDescription ?? 'MrPhone is an independent tech repair and retail group with nine stores across London and the Home Counties. Same-day phone, laptop and MacBook repairs, devices and accessories.';
+$pageDescription = $pageDescription ?? 'MrPhone is an independent tech repair and retail group with eight stores across London and the Home Counties. Same-day phone, laptop and MacBook repairs, devices and accessories.';
 $currentPage = $currentPage ?? 'home';
 ?>
 <!DOCTYPE html>

@@ -40,6 +40,7 @@ $stores = [
         'email'   => 'Mpreading@mrphone.co.uk',
         'address' => '523 Oxford Road, Reading, RG30 1HF',
         'hours'   => [['Mon – Sat', '09:00 – 18:00'], ['Sunday', '10:00 – 17:00']],
+        'images'  => ['assets/imgs/OxfordRoadReading-1.jpeg', 'assets/imgs/OxfordRoadReading-2.jpeg'],
     ],
     [
         'slug'    => 'union-street',
@@ -60,6 +61,7 @@ $stores = [
         'email'   => 'mpneasden@mrphone.co.uk',
         'address' => '201 High Road, London, NW10 2SB',
         'hours'   => [['Mon – Sat', '09:00 – 19:00'], ['Sunday', '10:00 – 17:00']],
+        'images'  => ['assets/imgs/NeasdenShop-1.jpeg', 'assets/imgs/NeasdenShop-2.jpeg'],
     ],
     [
         'slug'    => 'east-grinstead',
@@ -80,6 +82,7 @@ $stores = [
         'email'   => 'Mpwatford@mrphone.co.uk',
         'address' => '217 St Albans Road, Watford, WD24 5BH',
         'hours'   => [['Mon – Sat', '09:00 – 19:00'], ['Sunday', '10:00 – 17:00']],
+        'images'  => ['assets/imgs/Watford-1.jpeg', 'assets/imgs/Watford-2.jpeg'],
     ],
     [
         'slug'    => 'abingdon',
@@ -90,6 +93,7 @@ $stores = [
         'email'   => 'Mpabingdon@mrphone.co.uk',
         'address' => '4 The Square, Abingdon, OX14 5AR',
         'hours'   => [['Mon – Sat', '09:30 – 18:00'], ['Sunday', '10:00 – 16:00']],
+        'images'  => ['assets/imgs/AbingdonShop-1.jpeg', 'assets/imgs/AbingdonShop-2.jpeg'],
     ],
     [
         'slug'    => 'rickmansworth',
@@ -100,16 +104,7 @@ $stores = [
         'email'   => 'MpRickmansworth@mrphone.co.uk',
         'address' => '106 High Street, Rickmansworth, WD3 1AQ',
         'hours'   => [['Mon – Sat', '09:00 – 18:00'], ['Sunday', '10:00 – 16:00']],
-    ],
-    [
-        'slug'    => 'hanwell',
-        'name'    => 'MrPhone Hanwell',
-        'label'   => 'Hanwell',
-        'area'    => 'London',
-        'phone'   => '07840 736006',
-        'email'   => '',
-        'address' => 'Boston Road, Hanwell, London, W7 3SJ',
-        'hours'   => [['Mon – Sat', '09:00 – 18:00'], ['Sunday', '10:00 – 16:00']],
+        'images'  => ['assets/imgs/Rickmansworth-1.jpeg', 'assets/imgs/Rickmansworth-2.jpeg', 'assets/imgs/Rickmansworth-3.jpeg'],
     ],
     [
         'slug'    => 'food-wine',

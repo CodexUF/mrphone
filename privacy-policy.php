@@ -55,7 +55,7 @@ require __DIR__ . '/includes/page-hero.php';
                 <section id="who-we-are">
                     <h2>Who we are</h2>
                     <p>
-                        MrPhone ("we", "us", "our") is an independent tech repair and retail business with nine stores
+                        MrPhone ("we", "us", "our") is an independent tech repair and retail business with eight stores
                         across London, Berkshire, Oxfordshire, Hertfordshire and West Sussex. Our main shop and
                         correspondence address is <strong><?= e($stores[0]['address']) ?></strong>.
                     </p>

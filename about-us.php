@@ -5,7 +5,7 @@ require_once __DIR__ . '/config.php';
 
 $currentPage = 'about';
 $pageTitle = 'About us';
-$pageDescription = 'Meet MrPhone: over 15 years of high-end tech repair, nine UK stores, and a team that treats your devices like their own. Read our mission, vision and customer promise.';
+$pageDescription = 'Meet MrPhone: over 15 years of high-end tech repair, eight UK stores, and a team that treats your devices like their own. Read our mission, vision and customer promise.';
 
 require __DIR__ . '/includes/header.php';
 
@@ -33,14 +33,14 @@ require __DIR__ . '/includes/page-hero.php';
                     running smoothly, whether you want to fix, buy or upgrade.
                 </p>
                 <p>
-                    Since opening our first shop we have grown into a group of nine stores across London, Berkshire,
+                    Since opening our first shop we have grown into a group of eight stores across London, Berkshire,
                     Oxfordshire, Hertfordshire and West Sussex. The same promise runs through every counter: honest advice,
                     premium parts and a repair you can rely on.
                 </p>
             </div>
 
             <div class="mt-9 grid gap-4 sm:grid-cols-3">
-                <?php foreach ([['15+', 'Years of experience'], ['9', 'UK stores'], ['100%', 'Customer satisfaction goal']] as $i => $fact): ?>
+                <?php foreach ([['15+', 'Years of experience'], ['8', 'UK stores'], ['100%', 'Customer satisfaction goal']] as $i => $fact): ?>
                     <div class="reveal rounded-2xl border border-line/80 bg-ink/[0.03] p-5" style="--delay: <?= 60 * $i ?>ms">
                         <p class="text-3xl font-extrabold tracking-tightest"><?= e($fact[0]) ?></p>
                         <p class="mt-1 text-[11px] uppercase tracking-[0.14em] text-muted"><?= e($fact[1]) ?></p>
@@ -254,7 +254,7 @@ require __DIR__ . '/includes/page-hero.php';
 
 <?php
 $ctaTitle = 'Come and meet the team.';
-$ctaText = 'Nine stores, one standard. Pop into your nearest MrPhone for repairs, devices, accessories or a chat about your upgrade.';
+$ctaText = 'Eight stores, one standard. Pop into your nearest MrPhone for repairs, devices, accessories or a chat about your upgrade.';
 $ctaPrimary = 'Find your store';
 $ctaPrimaryHref = 'mrphone-shop.php';
 require __DIR__ . '/includes/cta-band.php';

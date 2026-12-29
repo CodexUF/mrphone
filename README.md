@@ -29,8 +29,8 @@ validates, emails the relevant shop and writes a backup copy of every enquiry to
 | --- | --- |
 | `/index.php` | Home: hero, services, process, about, shop, reviews, FAQs, booking form |
 | `/repairs-servicing.php` | Repairs & servicing: device types, phone/laptop repairs, common faults |
-| `/mrphone-shop.php` | Store locator: all nine shops with addresses, phones and hours |
-| `/store.php?store=reading` | Individual store page (also `union-street`, `neasden`, `east-grinstead`, `watford`, `abingdon`, `rickmansworth`, `hanwell`, `food-wine`) |
+| `/mrphone-shop.php` | Store locator: all eight shops with addresses, phones and hours |
+| `/store.php?store=reading` | Individual store page (also `union-street`, `neasden`, `east-grinstead`, `watford`, `abingdon`, `rickmansworth`, `food-wine`) |
 | `/mobile-phones.php` | Mobile phones: brands, buying options, stock checks |
 | `/wholesale-deals.php` | Wholesale deals: benefits, categories, trade enquiry form |
 | `/about-us.php` | About us: story, mission/vision/goal, reviews, complaint form |
@@ -38,7 +38,7 @@ validates, emails the relevant shop and writes a backup copy of every enquiry to
 | `/privacy-policy.php` | Privacy policy (UK GDPR) |
 
 The header menu mirrors the live site — Home, **Our stores** (dropdown with all
-nine locations), Repairs & servicing, Mobile phones, Wholesale, About us — plus a
+eight locations), Repairs & servicing, Mobile phones, Wholesale, About us — plus a
 Book a repair button. The same links are repeated in the footer and mobile menu.
 
 ---
@@ -55,7 +55,7 @@ wholesale-deals.php       Wholesale deals + trade form
 about-us.php              About us + complaint form
 contact.php               Contact + repair form
 privacy-policy.php        Privacy policy
-config.php                Site details, all nine stores, content arrays, helpers
+config.php                Site details, all eight stores, content arrays, helpers
 contact-handler.php       Validation, CSRF, rate limit, mail + log (all forms)
 includes/header.php       <head>, top bar, sticky nav, store dropdown, mobile menu
 includes/footer.php       Full site map footer, wordmark, mobile CTA bar
@@ -77,7 +77,7 @@ Almost everything a shop owner would change lives in `config.php`:
 | Setting | What it controls |
 | --- | --- |
 | `$site` | Name, phone, email, address, map, review score, warranty |
-| `$stores` | All nine stores: name, slug, area, phone, email, address, hours. Powers the header dropdown, locator, each store page and the form store picker |
+| `$stores` | All eight stores: name, slug, area, phone, email, address, hours. Powers the header dropdown, locator, each store page and the form store picker |
 | `$nav` | Header navigation |
 | `$storeServices`, `$commonIssues` | Repair grids on the repairs and store pages |
 | `$services` | The four home-page service cards |
@@ -91,8 +91,8 @@ Almost everything a shop owner would change lives in `config.php`:
 ### Before launch
 
 1. Confirm every store's address, phone, email and opening hours in `$stores`.
-   East Grinstead and Hanwell have no published email address, so their
-   enquiries fall back to `$site['email']`.
+   East Grinstead has no published email address, so its enquiries fall back
+   to `$site['email']`.
 2. Point the Instagram / Facebook / TikTok links in `includes/footer.php` at the
    real profiles (they currently use `#`).
 3. Replace `storage/.htaccess` protection with an equivalent rule if you deploy

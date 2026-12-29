@@ -5,7 +5,7 @@ require_once __DIR__ . '/config.php';
 
 $currentPage = 'repairs';
 $pageTitle = 'Repairs & Servicing';
-$pageDescription = 'Expert phone, laptop, MacBook and tablet repairs at MrPhone. Free diagnostics, premium parts, same-day service and a warranty on every repair across our nine UK stores.';
+$pageDescription = 'Expert phone, laptop, MacBook and tablet repairs at MrPhone. Free diagnostics, premium parts, same-day service and a warranty on every repair across our eight UK stores.';
 
 require __DIR__ . '/includes/header.php';
 

@@ -16,7 +16,7 @@ if ($store === null) {
         <div class="mx-auto max-w-3xl px-5 text-center sm:px-8">
             <p class="eyebrow justify-center">404</p>
             <h1 class="mt-5 text-4xl font-extrabold tracking-tightest sm:text-5xl">That store page<br><span class="serif-accent text-lime">isn't here.</span></h1>
-            <p class="mx-auto mt-5 max-w-md text-sm leading-relaxed text-muted">The link may be out of date. Browse all nine MrPhone locations to find your nearest shop.</p>
+            <p class="mx-auto mt-5 max-w-md text-sm leading-relaxed text-muted">The link may be out of date. Browse all eight MrPhone locations to find your nearest shop.</p>
             <div class="mt-8 flex flex-wrap justify-center gap-3">
                 <a href="mrphone-shop.php" class="btn btn-primary">All stores <?= icon('arrow-up-right', 'h-4 w-4') ?></a>
                 <a href="contact.php" class="btn btn-ghost">Contact us</a>
@@ -110,8 +110,15 @@ require __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
-            <div class="lg:col-span-6">
-                <div class="h-full overflow-hidden rounded-3xl border border-line bg-surface/60">
+            <div class="flex flex-col gap-4 lg:col-span-6">
+                <?php if (!empty($store['images'])): ?>
+                    <div class="store-gallery relative aspect-[4/3] overflow-hidden rounded-3xl border border-line bg-surface/60" data-gallery>
+                        <?php foreach ($store['images'] as $i => $image): ?>
+                            <img class="store-gallery__img<?= $i === 0 ? ' is-active' : '' ?>" src="<?= e($image) ?>" alt="<?= e($store['name']) ?> shop<?= $i > 0 ? ' - photo ' . ($i + 1) : '' ?>" loading="<?= $i === 0 ? 'eager' : 'lazy' ?>" decoding="async">
+                        <?php endforeach; ?>
+                    </div>
+                <?php endif; ?>
+                <div class="flex-1 overflow-hidden rounded-3xl border border-line bg-surface/60">
                     <iframe class="map-frame min-h-[22rem]" src="<?= e(map_embed($store['address'])) ?>" title="Map showing <?= e($store['name']) ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>

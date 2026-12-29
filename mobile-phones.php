@@ -5,7 +5,7 @@ require_once __DIR__ . '/config.php';
 
 $currentPage = 'phones';
 $pageTitle = 'Mobile phones';
-$pageDescription = 'Shop new and certified refurbished mobile phones at MrPhone. iPhone, Samsung, Google Pixel, OnePlus and Xiaomi handsets with warranty, setup and trade-in across nine UK stores.';
+$pageDescription = 'Shop new and certified refurbished mobile phones at MrPhone. iPhone, Samsung, Google Pixel, OnePlus and Xiaomi handsets with warranty, setup and trade-in across eight UK stores.';
 
 require __DIR__ . '/includes/header.php';
 

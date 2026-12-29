@@ -5,12 +5,12 @@ require_once __DIR__ . '/config.php';
 
 $currentPage = 'stores';
 $pageTitle = 'Store locator';
-$pageDescription = 'Find your nearest MrPhone shop: nine stores across Reading, London, Watford, Rickmansworth, Abingdon, East Grinstead and Isleworth for repairs, devices, vapes and accessories.';
+$pageDescription = 'Find your nearest MrPhone shop: eight stores across Reading, London, Watford, Rickmansworth, Abingdon, East Grinstead and Isleworth for repairs, devices, vapes and accessories.';
 
 require __DIR__ . '/includes/header.php';
 
 $heroEyebrow = 'Store locator';
-$heroTitle = 'Nine stores.';
+$heroTitle = 'Eight stores.';
 $heroAccent = 'One standard.';
 $heroText = 'Repairs, devices, accessories, vapes and perfumes — find your nearest MrPhone and walk in for a free diagnosis.';
 $heroCta = 'Book a repair';

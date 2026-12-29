@@ -34,7 +34,7 @@ require __DIR__ . '/includes/page-hero.php';
                 <span class="serif-accent text-lime">clear pricing.</span>
             </h2>
             <p class="reveal mt-5 max-w-md text-sm leading-relaxed text-muted" style="--delay:120ms">
-                Walk into any of our nine stores or send a message below. For urgent jobs, calling the shop directly is
+                Walk into any of our eight stores or send a message below. For urgent jobs, calling the shop directly is
                 always fastest.
             </p>
 
@@ -165,7 +165,7 @@ require __DIR__ . '/includes/page-hero.php';
     <div class="mx-auto max-w-7xl px-5 sm:px-8">
         <div class="flex items-end justify-between gap-4">
             <div>
-                <p class="eyebrow reveal">Nine shops</p>
+                <p class="eyebrow reveal">Eight shops</p>
                 <h2 class="reveal mt-4 text-2xl font-extrabold tracking-tightest sm:text-3xl" style="--delay:80ms">Call your local store</h2>
             </div>
             <a href="mrphone-shop.php" class="text-xs font-semibold text-muted transition hover:text-lime">All details</a>
